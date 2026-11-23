@@ -7,9 +7,9 @@
 
 Chinese job search agent and source-backed job hunting shortlist.
 
-**30 秒核心结论：** 覆盖 5 大中文招聘平台（BOSS直聘/猎聘/脉脉/智联/51job） · 去重短名单带原始来源 URL · 横评 10/12 分 · MIT 开源 0 元 · 更新于 2026-11-21。
+**第一次使用可以这样试**　试搜“杭州，产品经理，最近 7 天发布”。在短名单里打开一条原始职位链接，核对发布日期与应聘条件；刷新时间会单独标注。
 
-**一键安装 / 收藏：** `npx skills add ouxxyy/ouba-classmate --skill job-search` ｜ `claude plugin marketplace add ouxxyy/ouba-classmate` ｜ `gh api -X PUT /user/starred/ouxxyy/job-search`
+**安装：** `npx skills add ouxxyy/ouba-classmate --skill job-search`
 
 **开始使用：** [安装与首次搜索](#quick-start) · [查看输入输出示例](#quick-example)。
 
