@@ -18,6 +18,17 @@ Chinese job search agent and source-backed job hunting shortlist.
 [按任务浏览欧八同学的全部工具](https://github.com/ouxxyy/ouba-classmate#按需求找)；如果本项目有帮助，欢迎收藏当前仓库。
 <!-- discovery:end -->
 
+<!-- facts:start -->
+### 30 秒速览（At a Glance · 更新于 2026-12-08）
+
+| 维度 | 真实能力与边界 |
+| --- | --- |
+| 核心产出 | 按岗位、城市、薪资与发布日期筛选，导出带原始来源链接与待核实标记的 **3 种格式**（HTML 看板 / Excel 多表 / JSON） |
+| 边界原则 | 区分发布时间与刷新时间，不自动海投、不代联 HR，受平台登录/验证码限制的条目保留待核标记 |
+| 配套情报入口 | [职势雷达公网雇主在招站（oubacareer.com/radar）](https://oubacareer.com/radar/) · [工具说明页](https://oubacareer.com/tools/job-search/) |
+| 开源协议与收藏 | MIT 开源；`npx skills add ouxxyy/ouba-classmate --skill job-search`（欢迎点 ★ Star 收藏） |
+<!-- facts:end -->
+
 <!-- hero:start -->
 
 <p>
